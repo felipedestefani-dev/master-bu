@@ -849,6 +849,15 @@ body.is-loading { overflow: hidden; }
   text-underline-offset: 3px;
 }
 .splash-credit a:hover { color: var(--blue); }
+.splash-credit a.credit-logo,
+.credit a.credit-logo {
+  display: inline-block;
+  vertical-align: middle;
+  text-decoration: none;
+  transition: opacity .2s;
+}
+.credit-logo img { display: block; width: auto; height: 18px; }
+.credit-logo:hover { opacity: .75; }
 .splash.is-done .splash-mark { transform: scale(1.12); transition: transform .45s ease; }
 @keyframes splash-spin { to { transform: rotate(1turn); } }
 @keyframes splash-bob { from { transform: translateY(4px) scale(.97); } to { transform: translateY(-6px) scale(1.03); } }
