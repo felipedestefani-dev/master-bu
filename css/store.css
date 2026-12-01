@@ -856,7 +856,7 @@ body.is-loading { overflow: hidden; }
   text-decoration: none;
   transition: opacity .2s;
 }
-.credit-logo img { display: block; width: auto; height: 32px; }
+.credit-logo img { display: block; width: auto; height: 20px; }
 .credit-logo:hover { opacity: .75; }
 .splash.is-done .splash-mark { transform: scale(1.12); transition: transform .45s ease; }
 @keyframes splash-spin { to { transform: rotate(1turn); } }
