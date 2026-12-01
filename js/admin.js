@@ -221,7 +221,7 @@ function shell(title, body, actions = "", lede = "") {
         <div id="editor"></div>
         <p class="msg" id="desk-msg" role="status" aria-live="polite"></p>
         ${body}
-        <p class="credit">Site desenvolvido por <a class="credit-logo" href="https://felipeseussites.vercel.app" target="_blank" rel="noopener noreferrer"><img src="/assets/north-company.png" alt="North Company" width="122" height="18" /></a></p>
+        <p class="credit">Site desenvolvido por <a class="credit-logo" href="https://felipeseussites.vercel.app" target="_blank" rel="noopener noreferrer"><img src="/assets/linha-criativa.png" alt="Linha Criativa" width="170" height="32" /></a></p>
       </div>
     </div>`;
 }
@@ -573,7 +573,7 @@ function render() {
           <button class="solid" type="submit">Entrar</button>
           <p class="msg" id="login-msg"></p>
           <a href="/">Voltar para a loja</a>
-          <p class="credit">Site desenvolvido por <a class="credit-logo" href="https://felipeseussites.vercel.app" target="_blank" rel="noopener noreferrer"><img src="/assets/north-company.png" alt="North Company" width="122" height="18" /></a></p>
+          <p class="credit">Site desenvolvido por <a class="credit-logo" href="https://felipeseussites.vercel.app" target="_blank" rel="noopener noreferrer"><img src="/assets/linha-criativa.png" alt="Linha Criativa" width="170" height="32" /></a></p>
         </form>
       </div>`;
     document.getElementById("login").addEventListener("submit", login);
